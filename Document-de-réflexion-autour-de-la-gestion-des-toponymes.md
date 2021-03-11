@@ -1,7 +1,7 @@
 # Introduction
 Ce document a pour objectif de préparer une meilleure gestion des toponymes dans les Bases Adresses Locales. 
 
-Les évolutions envisagées faciliteront la création et l'attribution des toponymes dans l'éditeur de Base Adresse Locale "Mes Adresses". De plus, elles permettront de prendre en compte le champ `lieudit_complement_nom ` à l'import et à l'export des fichiers au format BAL.
+Les évolutions envisagées faciliteront la création et l'attribution des toponymes dans l'éditeur de Base Adresse Locale "Mes Adresses". De plus, elles permettront de prendre en compte le champ `lieudit_complement_nom` à l'import et à l'export des fichiers au format BAL.
 
 ## Modification des collections :
 ### Numéro

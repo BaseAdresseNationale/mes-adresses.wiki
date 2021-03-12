@@ -16,7 +16,7 @@ Les évolutions envisagées faciliteront la création et l'attribution des topon
 
 ### Toponyme (nouveau)
 - nom
-- position
+- positions
 
 ------------
 

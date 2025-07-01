@@ -2,10 +2,10 @@
 
 | Champ                      | Import |Export     | Édition | Commentaire |
 |----------------------------|--------|-----------|---------|-------------|
+| cle_interop                | ❌     | ⚠️       | ❌     | Le code voie n’est pas importé et le code voie sera toujours XXXX  |
 | id_ban_commune             | ✅| ✅       | ❌     |              |
 | id_ban_toponyme             | ✅| ✅       | ❌     |              |
 | id_ban_adresse             | ✅| ✅       | ❌     |              |
-| cle_interop                | ❌     | ⚠️       | ❌     | Le code voie n’est pas importé et le code voie sera toujours XXXX  |
 | commune_insee              | ✅     | ✅       | ❌     |              |
 | commune_nom                | ✅     | ✅       | ❌     | Automatique réécrit avec le nom de commune correspond au code INSEE du COG|
 | commune_nom_XXX            | ✅     | ✅       | ❌     |              |

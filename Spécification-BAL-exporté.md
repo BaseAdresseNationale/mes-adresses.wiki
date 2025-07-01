@@ -8,7 +8,7 @@
 | id_ban_adresse             | ✅| ✅       | ❌     |              |
 | commune_insee              | ✅     | ✅       | ❌     |              |
 | commune_nom                | ✅     | ✅       | ❌     | Automatique réécrit avec le nom de commune correspond au code INSEE du COG|
-| commune_nom_XXX            | ✅     | ✅       | ❌     |              |
+| commune_nom_XXX            | ✅     | ✅       | ✅     |              |
 | commune_deleguee_insee     | ✅     | ✅       | ✅     |              |
 | commune_deleguee_nom       | ✅     | ✅       | ❌     |              |
 | commune_deleguee_nom_XXX   | ❌     | ❌       | ❌     |              |

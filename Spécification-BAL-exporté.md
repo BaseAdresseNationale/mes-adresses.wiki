@@ -1,4 +1,4 @@
-# Champs édité et exporté par mes-adresses (format 1.4)
+# Liste des champs géré par mes-adresses (format 1.4)
 
 | Champ                      | Import |Export     | Édition | Commentaire |
 |----------------------------|--------|-----------|---------|-------------|

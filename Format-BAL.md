@@ -26,7 +26,7 @@
 | date_der_maj               | ✅     | ✅       | ✅     ||
 | certification_commune      | ✅     | ✅       | ✅     ||
 
-## Liste des langues régionales prisent en charge
+# Liste des langues régionales prisent en charge
 - français
 - breton
 - basque

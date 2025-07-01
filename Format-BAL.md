@@ -41,3 +41,6 @@
 - occitan
 - catalan
 - picard
+- provençal
+- niçard
+- flamand

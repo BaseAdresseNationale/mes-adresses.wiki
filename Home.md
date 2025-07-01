@@ -1,4 +1,4 @@
-mes-adresses l'interface graphique des communes pour gérer leurs BALs marche de pair avec mes-adresses-api 
+`mes-adresses` l'interface graphique des communes pour gérer leurs BALs marche de pair avec mes-adresses-api 
 
 À la création d'une BAL, les adresses proviennent :
 - soit avec la BAL de l'api-depot,

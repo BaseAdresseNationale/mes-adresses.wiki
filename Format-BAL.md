@@ -1,14 +1,16 @@
-# Champs format BAL 1.3
+# Champs édité et exporté par mes-adresses (format 1.4)
 
 | Champ                      | Import |Export     | Édition | Commentaire |
 |----------------------------|--------|-----------|---------|-------------|
-| uid_adresse                | ❌     | ❌       | ❌     |              |
+| id_ban_commune             | ✅| ✅       | ❌     |              |
+| id_ban_toponyme             | ✅| ✅       | ❌     |              |
+| id_ban_adresse             | ✅| ✅       | ❌     |              |
 | cle_interop                | ❌     | ⚠️       | ❌     | Le code voie n’est pas importé et le code voie sera toujours XXXX  |
 | commune_insee              | ✅     | ✅       | ❌     |              |
-| commune_nom                | ✅     | ⚠️       | ❌     | Automatique réécrit avec le nom de commune correspond au code INSEE du COG|
-| commune_nom_XXX            | ❌     | ❌       | ❌     |              |
-| commune_deleguee_insee     | ❌     | ❌       | ❌     |              |
-| commune_deleguee_nom       | ❌     | ❌       | ❌     |              |
+| commune_nom                | ✅     | ✅       | ❌     | Automatique réécrit avec le nom de commune correspond au code INSEE du COG|
+| commune_nom_XXX            | ✅     | ✅       | ❌     |              |
+| commune_deleguee_insee     | ✅     | ✅       | ✅     |              |
+| commune_deleguee_nom       | ✅     | ✅       | ❌     |              |
 | commune_deleguee_nom_XXX   | ❌     | ❌       | ❌     |              |
 | voie_nom                   | ✅     | ✅       | ✅     |              |
 | voie_nom_XXX               | ✅     | ✅       | ✅     ||
